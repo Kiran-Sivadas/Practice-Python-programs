@@ -1,0 +1,25 @@
+from graphic import *
+from graphic.graphic_3d import *
+
+l=int(input("Enter Length of Rectangle : "))
+b=int(input("Enter Breadth of Rectangle : "))
+h=int(input("Enter Height of Rectangle : "))
+print("\n")
+r=int(input("Enter Radius of Circle : "))
+print("\n")
+
+rec_area(l,b)
+print("\n")
+rec_perimeter(l,b)
+print("\n")
+cir_area(r)
+print("\n")
+cir_perimeter(r)
+print("\n")
+cub_area(l,b,h)
+print("\n")
+cub_perimeter(l,b,h)
+print("\n")
+sp_area(r)
+print("\n")
+sp_perimeter(r)
